@@ -71,12 +71,6 @@ copy .env.example .env.local
 
 3. Update the values in `.env.local`:
 
-```env
-ADMIN_USERNAME=admin
-ADMIN_PASSWORD=adminpassword07
-INSTAGRAM_ACCESS_TOKEN=your_instagram_long_lived_token_here
-# MONGODB_URI=mongodb://localhost:27017/sh-cinematic
-```
 
 4. Start the development server:
 
