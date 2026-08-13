@@ -1,0 +1,358 @@
+@import url("https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body, button, input, select, textarea {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "SF Pro", "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+}
+
+.cursive {
+  font-family: "Cedarville Cursive", cursive;
+}
+.Welcome-text {
+  background: linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.4),
+      rgba(255, 255, 255, 0.4)
+    ),
+    linear-gradient(90.01deg, #e59cff 0.01%, #ba9cff 50.01%, #9cb2ff 100%);
+  background-blend-mode: normal, screen;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.Welcome-box {
+  isolation: isolate;
+  overflow: hidden;
+  align-items: center;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border-radius: 32px;
+  box-shadow: inset 0 -7px 11px #a48fff1f;
+  display: flex;
+
+  position: relative;
+  width: -moz-max-content;
+  width: max-content;
+  transition: 0.45s cubic-bezier(0.6, 0.6, 0, 1) box-shadow;
+}
+
+.button-primary {
+  background: linear-gradient(
+      180deg,
+      rgba(60, 8, 126, 0) 0%,
+      rgba(60, 8, 126, 0.32) 100%
+    ),
+    rgba(113, 47, 255, 0.12);
+  box-shadow: inset 0 0 12px #bf97ff3d;
+}
+.button-primary:hover {
+  background: linear-gradient(
+      180deg,
+      rgba(60, 8, 126, 0) 0%,
+      rgba(60, 8, 126, 0.42) 100%
+    ),
+    rgba(113, 47, 255, 0.24);
+  box-shadow: inset 0 0 12px #bf97ff70;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-hidden {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Liquid Blob Background Animations */
+@keyframes float-blob-1 {
+  0% { transform: translate(0px, 0px) scale(1); }
+  33% { transform: translate(30px, -50px) scale(1.1); }
+  66% { transform: translate(-20px, 20px) scale(0.95); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+@keyframes float-blob-2 {
+  0% { transform: translate(0px, 0px) scale(1); }
+  50% { transform: translate(-40px, 40px) scale(1.15); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+@keyframes float-blob-3 {
+  0% { transform: translate(0px, 0px) scale(1); }
+  40% { transform: translate(50px, 20px) scale(0.9); }
+  80% { transform: translate(-20px, -40px) scale(1.05); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+.animate-blob-1 {
+  animation: float-blob-1 15s infinite ease-in-out;
+}
+
+.animate-blob-2 {
+  animation: float-blob-2 18s infinite ease-in-out;
+}
+
+.animate-blob-3 {
+  animation: float-blob-3 20s infinite ease-in-out;
+}
+
+/* Glassmorphism Design Language */
+.liquid-glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(24px) saturate(170%);
+  -webkit-backdrop-filter: blur(24px) saturate(170%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37),
+              inset 0 1px 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.liquid-glass-dark {
+  background: rgba(10, 10, 15, 0.6);
+  backdrop-filter: blur(30px) saturate(180%);
+  -webkit-backdrop-filter: blur(30px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 10px 40px 0 rgba(0, 0, 0, 0.5),
+              inset 0 1px 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.liquid-glass-premium {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+  backdrop-filter: blur(25px) saturate(200%);
+  -webkit-backdrop-filter: blur(25px) saturate(200%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4),
+              inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.liquid-glass-glow {
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.15),
+              inset 0 1px 2px rgba(255, 255, 255, 0.15);
+}
+
+.liquid-border-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.liquid-border-shine::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.13) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-25deg);
+  transition: 0.75s;
+}
+
+.liquid-border-shine:hover::before {
+  left: 150%;
+  transition: 0.75s;
+}
+
+/* Custom iOS Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 99px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+/* Frosted Champagne Gold & Cinematic Bronze Theme Active Rules */
+.light-mode-active {
+  background-color: #faf7f2;
+  color: #1f1608;
+  color-scheme: light;
+}
+
+.light-mode-active body {
+  background-color: #faf7f2;
+  color: #1f1608;
+}
+
+/* Hide Three.js canvas stars in warm theme */
+.light-mode-active canvas,
+.light-mode-active .fixed.inset-0.-z-10 {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Restyle backdrop gradient blooms to be beautiful soft warm amber and gold blurs */
+.light-mode-active .animate-blob-1 {
+  background-color: rgba(197, 160, 89, 0.15) !important;
+}
+.light-mode-active .animate-blob-2 {
+  background-color: rgba(217, 119, 6, 0.1) !important;
+}
+.light-mode-active .animate-blob-3 {
+  background-color: rgba(225, 112, 85, 0.1) !important;
+}
+
+.light-mode-active main {
+  background: radial-gradient(125% 125% at 50% 10%, #faf7f2 45%, #e6dfd1 100%) !important;
+}
+
+/* Frosted Champagne Glassmorphism Overrides */
+.light-mode-active .liquid-glass {
+  background: rgba(255, 253, 248, 0.65) !important;
+  backdrop-filter: blur(24px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+  border: 1px solid rgba(197, 160, 89, 0.22) !important;
+  box-shadow: 0 10px 30px -10px rgba(77, 61, 36, 0.08),
+              inset 0 1px 1px 0 rgba(255, 255, 255, 0.95) !important;
+}
+
+.light-mode-active .liquid-glass-premium {
+  background: linear-gradient(135deg, rgba(255, 253, 248, 0.85) 0%, rgba(255, 251, 242, 0.55) 100%) !important;
+  backdrop-filter: blur(25px) saturate(200%) !important;
+  -webkit-backdrop-filter: blur(25px) saturate(200%) !important;
+  border: 1px solid rgba(197, 160, 89, 0.28) !important;
+  box-shadow: 0 20px 40px -15px rgba(77, 61, 36, 0.06),
+              inset 0 1px 0 rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Force headings, labels, texts and lists to be deep bronze-black */
+.light-mode-active h1,
+.light-mode-active h2,
+.light-mode-active h3,
+.light-mode-active h4,
+.light-mode-active .text-white,
+.light-mode-active .Welcome-box span {
+  color: #24190b !important;
+}
+
+.light-mode-active p,
+.light-mode-active .text-gray-200,
+.light-mode-active .text-gray-300,
+.light-mode-active .text-gray-400 {
+  color: #4a3e2e !important;
+}
+
+.light-mode-active .text-gray-500 {
+  color: #786b5b !important;
+}
+
+.light-mode-active .Welcome-box {
+  background: rgba(197, 160, 89, 0.08) !important;
+  border-color: rgba(197, 160, 89, 0.25) !important;
+}
+
+/* Cinematic Gold & Bronze overrides for status elements */
+.light-mode-active .absolute.inset-0.bg-gradient-to-r.from-emerald-950\/20 {
+  background: linear-gradient(to right, rgba(255, 251, 242, 0.9) 0%, rgba(245, 235, 215, 0.4) 100%) !important;
+}
+
+.light-mode-active .text-green-400,
+.light-mode-active .text-purple-400,
+.light-mode-active .text-cyan-400,
+.light-mode-active .text-orange-400,
+.light-mode-active .bg-clip-text.bg-gradient-to-r.from-purple-400 {
+  color: #a17a38 !important;
+}
+
+/* Warm theme gradient buttons override */
+.light-mode-active .bg-gradient-to-r.from-purple-500.via-pink-500,
+.light-mode-active .bg-gradient-to-r.from-purple-600.to-pink-600 {
+  background: linear-gradient(to right, #b5893d, #8c621f) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(140, 98, 31, 0.25) !important;
+}
+
+/* Activity rings progress tracks background fill adjustment */
+.light-mode-active circle.text-white\/5 {
+  color: rgba(77, 61, 36, 0.06) !important;
+}
+
+/* Custom categories scroll control arrows */
+.light-mode-active .absolute.top-1\/2.bg-black\/50 {
+  background: rgba(255, 253, 248, 0.95) !important;
+  border: 1px solid rgba(197, 160, 89, 0.2) !important;
+  color: #24190b !important;
+}
+
+/* Video controls & sliders */
+.light-mode-active .bg-black\/60 {
+  background-color: rgba(255, 253, 248, 0.9) !important;
+  color: #24190b !important;
+}
+
+/* Packages/Pricing section features list adjustments */
+.light-mode-active .list-disc {
+  color: #61523f !important;
+}
+.light-mode-active ul.space-y-4 li,
+.light-mode-active ul.space-y-1\.5 li {
+  color: #4a3e2e !important;
+}
+
+/* Interactive form inputs & inputs wrapper styles */
+.light-mode-active input,
+.light-mode-active select,
+.light-mode-active textarea {
+  background: rgba(77, 61, 36, 0.03) !important;
+  border: 1px solid rgba(197, 160, 89, 0.22) !important;
+  color: #1f1608 !important;
+}
+.light-mode-active input:focus,
+.light-mode-active select:focus,
+.light-mode-active textarea:focus {
+  border-color: #b5893d !important;
+  background: #ffffff !important;
+}
+.light-mode-active input::placeholder,
+.light-mode-active textarea::placeholder {
+  color: #a89a88 !important;
+}
+
+/* iOS Reminders list items in Light Mode */
+.light-mode-active .shrink-0.text-white\/10 {
+  color: rgba(77, 61, 36, 0.15) !important;
+}
+.light-mode-active .line-through.decoration-white\/20 {
+  text-decoration-color: rgba(77, 61, 36, 0.25) !important;
+}
+
+/* Skills/Technologies item names */
+.light-mode-active .bg-black\/40 {
+  background-color: rgba(255, 253, 248, 0.5) !important;
+  border-color: rgba(197, 160, 89, 0.15) !important;
+}
+
+/* Scrollbar adjustment */
+.light-mode-active ::-webkit-scrollbar-track {
+  background: #faf7f2;
+}
+.light-mode-active ::-webkit-scrollbar-thumb {
+  background: rgba(197, 160, 89, 0.25);
+}
+
